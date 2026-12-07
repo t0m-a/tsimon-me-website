@@ -234,7 +234,12 @@
           <!-- Pillar 3 -->
           <article class="matrix-card">
             <span class="matrix-card-num">03 / SYSTÈMES IA</span>
-            <h3 class="matrix-card-title">Ingénierie de contexte &amp; Systèmes IA</h3>
+            <h3 class="matrix-card-title">
+              <a href="https://github.com/t0m-a" target="_blank" rel="noopener noreferrer" title="Consulter GitHub (Lien externe)">
+                <span>Ingénierie de contexte &amp; Systèmes IA</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </h3>
             <p class="matrix-card-desc">
               Transformation de LLM génériques en amplificateurs cognitifs structurés, apprenant et partageant une mémoire multicouche curatée via un Federated Hybrid RAG Memory Server. Intégrations Model Context Protocol (MCP), orchestration d'agents locaux, conception de contextes partagés et de pipelines avancés, évaluation RLHF et application de garde-fous épistémiques.
             </p>
@@ -295,6 +300,65 @@
           <!-- Project 1 -->
           <article class="project-card">
             <span class="project-category">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
+              Infrastructure IA &amp; Ingénierie de contexte
+            </span>
+            <h3 class="project-title">
+              <a href="https://github.com/t0m-a" target="_blank" rel="noopener noreferrer" title="Consulter GitHub (Lien externe)">
+                <span>Système de mémoire IA fédérée</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+              </a>
+            </h3>
+            <div class="project-meta-block">
+              <span class="meta-label">Architecture du problème</span>
+              <p class="meta-content">
+                Les agents de code et assistants IA souffrent d'amnésie entre sessions, de bases vectorielles obsolètes et de dépendance fournisseur — hallucinant silencieusement et perdant le contexte entre IDE, CLI et interfaces web isolés.
+              </p>
+            </div>
+            <div class="project-meta-block">
+              <span class="meta-label">Stack &amp; Méthodes</span>
+              <p class="meta-content">
+                Cloudflare Workers &amp; Durable Objects (SQLite + FTS5), Vectorize (bge-m3 + cross-encoder reranking), temporal Knowledge Graph, Streamable HTTP MCP, hiérarchie mémoire CQRS L0/L1/L2 et sauvegardes automatisées sur R2.
+              </p>
+            </div>
+            <div class="project-meta-block">
+              <span class="meta-label">Impact humain &amp; opérationnel</span>
+              <p class="meta-content">
+                Conception d'un système de mémoire edge fédérée unifiant clients distants, archives cloud et nœuds edge, publié en open-source sous le nom de Lemon Ledger, un registre de contexte MCP auditable et agnostique de modèle, avec ADR immuables, triage des contradictions et rollback LIFO.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <span class="project-category">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+              Opérations de parc d'entreprise
+            </span>
+            <h3 class="project-title">Observabilité multi-tenants pour flotte MSP</h3>
+            <div class="project-meta-block">
+              <span class="meta-label">Architecture du problème</span>
+              <p class="meta-content">
+                Gestion de plus de 100 environnements clients avec plus de 3 500 endpoints, rédaction de la documentation et des processus NOC, gestion des escalades N2/N3.
+              </p>
+            </div>
+            <div class="project-meta-block">
+              <span class="meta-label">Stack &amp; Méthodes</span>
+              <p class="meta-content">
+                Supervision RMM centralisée, scripts de diagnostic automatisés en PowerShell, pipelines de réplication BCDR et calibrage des seuils de baselines SNMP.
+              </p>
+            </div>
+            <div class="project-meta-block">
+              <span class="meta-label">Impact humain &amp; opérationnel</span>
+              <p class="meta-content">
+                Réduction de 40 % du MTTR, stabilisation des SLA à 99,9 %+ et rédaction de runbooks déterministes supprimant toute ambiguïté pour les équipes distribuées.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <span class="project-category">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
               Pédagogie civique &amp; Émancipation
             </span>
@@ -320,65 +384,6 @@
               <span class="meta-label">Impact humain &amp; opérationnel</span>
               <p class="meta-content">
                 Conception d'un programme d'apprentissage à fort pouvoir d'action à La Paz, en Bolivie, aidant la population en la dotant de compétences pratiques en hygiène numérique, sécurité et littératie technique.
-              </p>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project-card">
-            <span class="project-category">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
-              Infrastructure IA &amp; Ingénierie de contexte
-            </span>
-            <h3 class="project-title">
-              <a href="https://github.com/t0m-a?tab=repositories" target="_blank" rel="noopener noreferrer" title="Consulter les dépôts GitHub (Lien externe)">
-                <span>Système de mémoire IA fédérée</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            </h3>
-            <div class="project-meta-block">
-              <span class="meta-label">Architecture du problème</span>
-              <p class="meta-content">
-                Les agents de code et assistants IA souffrent d'amnésie entre sessions, de bases vectorielles obsolètes et de dépendance fournisseur — hallucinant silencieusement et perdant le contexte entre IDE, CLI et interfaces web isolés.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Stack &amp; Méthodes</span>
-              <p class="meta-content">
-                Cloudflare Workers &amp; Durable Objects (SQLite + FTS5), Vectorize (bge-m3 + cross-encoder reranking), temporal Knowledge Graph, Streamable HTTP MCP, hiérarchie mémoire CQRS L0/L1/L2 et sauvegardes automatisées sur R2.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Impact humain &amp; opérationnel</span>
-              <p class="meta-content">
-                Conception d'un système de mémoire edge fédérée unifiant clients distants, archives cloud et nœuds edge, publié en open-source sous le nom de Lemon Ledger, un registre de contexte MCP auditable et agnostique de modèle, avec ADR immuables, triage des contradictions et rollback LIFO.
-              </p>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project-card">
-            <span class="project-category">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
-              Opérations de parc d'entreprise
-            </span>
-            <h3 class="project-title">Observabilité multi-tenants pour flotte MSP</h3>
-            <div class="project-meta-block">
-              <span class="meta-label">Architecture du problème</span>
-              <p class="meta-content">
-                Gestion de plus de 100 environnements clients avec plus de 3 500 endpoints, rédaction de la documentation et des processus NOC, gestion des escalades N2/N3.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Stack &amp; Méthodes</span>
-              <p class="meta-content">
-                Supervision RMM centralisée, scripts de diagnostic automatisés en PowerShell, pipelines de réplication BCDR et calibrage des seuils de baselines SNMP.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Impact humain &amp; opérationnel</span>
-              <p class="meta-content">
-                Réduction de 40 % du MTTR, stabilisation des SLA à 99,9 %+ et rédaction de runbooks déterministes supprimant toute ambiguïté pour les équipes distribuées.
               </p>
             </div>
           </article>
@@ -424,12 +429,12 @@
               <div class="engagement-model-card">
                 <h3 class="engagement-model-title">// 03. Partenariats civiques &amp; pédagogiques</h3>
                 <p class="engagement-model-desc">
-                  Ateliers collaboratifs et conception d'architectures pour la souveraineté numérique, le chiffrement pratique et la littératie technologique en Amérique latine et à l'international.
+                  Ateliers collaboratifs et conception d'infrastructures pour la souveraineté numérique, le chiffrement pratique et la littératie technologique à La Paz, en Bolivie et en Amérique latine.
                 </p>
               </div>
 
               <div class="engagement-model-card">
-                <h3 class="engagement-model-title">// 04. Développement logiciel collaboratif &amp; transparent</h3>
+                <h3 class="engagement-model-title">// 04. Développement logiciel collaboratif</h3>
                 <p class="engagement-model-desc">
                   Développement et partage d'outils IT et IA sur <a href="https://github.com/t0m-a" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/t0m-a</a>.
                 </p>
@@ -464,15 +469,6 @@
                   <button type="button" class="copy-btn" data-copy="contact@tsimon.me" aria-label="Copier l'adresse principale">[Copier]</button>
                 </div>
 
-                <!-- Secondary Email -->
-                <div class="channel-item">
-                  <div>
-                    <span class="channel-label">E-MAIL DIRECT :</span><br>
-                    <a href="mailto:hello@tsimon.me" class="channel-value">hello@tsimon.me</a>
-                  </div>
-                  <button type="button" class="copy-btn" data-copy="hello@tsimon.me" aria-label="Copier l'adresse directe">[Copier]</button>
-                </div>
-
                 <!-- LinkedIn -->
                 <a href="https://www.linkedin.com/in/tsimonfreelance/" target="_blank" rel="noopener noreferrer" class="channel-item">
                   <div>
@@ -482,19 +478,19 @@
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                 </a>
 
-                <!-- Dossier vérifié: Ingénieur NOC Senior -->
+                <!-- CV: Ingénieur NOC Senior -->
                 <div class="channel-item">
                   <div>
-                    <span class="channel-label">DOSSIER // INGÉNIEUR NOC SENIOR :</span><br>
+                    <span class="channel-label">CV // INGÉNIEUR NOC SENIOR :</span><br>
                     <span class="channel-value" style="color: var(--text-primary);">Thomas_Simon_Senior_NOC_Engineer.pdf</span>
                   </div>
                   <a href="assets/Thomas_Simon_Senior_NOC_Engineer.pdf" download class="copy-btn" title="Télécharger le CV Ingénieur NOC Senior (PDF)">[Télécharger PDF]</a>
                 </div>
 
-                <!-- Dossier vérifié: Architecte IA & Cloud -->
+                <!-- CV: Architecte IA & Cloud -->
                 <div class="channel-item">
                   <div>
-                    <span class="channel-label">DOSSIER // ARCHITECTE IA &amp; CLOUD :</span><br>
+                    <span class="channel-label">CV // ARCHITECTE IA &amp; CLOUD :</span><br>
                     <span class="channel-value" style="color: var(--text-primary);">Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf</span>
                   </div>
                   <a href="assets/Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf" download class="copy-btn" title="Télécharger le CV Architecte IA &amp; Cloud (PDF)">[Télécharger PDF]</a>

@@ -815,6 +815,23 @@ html[lang="es"] .section-subtitle {
   line-height: var(--leading-snug);
 }
 
+.matrix-card-title a {
+  color: inherit;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color var(--transition-fast);
+}
+
+.matrix-card-title a svg {
+  flex-shrink: 0;
+}
+
+.matrix-card-title a:hover {
+  color: var(--accent-lime);
+}
+
 .matrix-card-desc {
   font-size: var(--text-sm);
   color: var(--text-secondary);
