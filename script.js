@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initUtcClock();
   initCopyButtons();
   initScrollSpy();
-  initThemeToggle();
 });
 
 /**
@@ -111,62 +110,4 @@ function initScrollSpy() {
   }, observerOptions);
 
   sections.forEach(section => observer.observe(section));
-}
-
-/**
- * 4. DARK / LIGHT THEME TOGGLE WITH LOCALSTORAGE PERSISTENCE
- */
-function initThemeToggle() {
-  const toggleBtn = document.getElementById('theme-toggle');
-  if (!toggleBtn) return;
-
-  function getTheme() {
-    return document.documentElement.getAttribute('data-theme') || 'dark';
-  }
-
-  function applyTheme(theme, persist) {
-    document.documentElement.setAttribute('data-theme', theme);
-    if (persist) {
-      try {
-        localStorage.setItem('tsimon-theme', theme);
-      } catch (e) {}
-    }
-
-    const isLight = theme === 'light';
-    toggleBtn.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
-    toggleBtn.setAttribute('title', isLight ? 'Switch to dark mode' : 'Switch to light mode');
-
-    // Update meta theme-color for browser chromes
-    const metaThemeColor = document.querySelector('meta[name="theme-color"]');
-    if (metaThemeColor) {
-      metaThemeColor.setAttribute('content', isLight ? '#f8fafc' : '#090b0e');
-    }
-  }
-
-  // Sync initial labels and attributes
-  applyTheme(getTheme(), false);
-
-  toggleBtn.addEventListener('click', () => {
-    const current = getTheme();
-    const next = current === 'light' ? 'dark' : 'light';
-    applyTheme(next, true);
-
-    const toast = document.getElementById('toast');
-    if (toast) {
-      toast.textContent = `Theme: ${next === 'light' ? 'Light Monograph' : 'Dark Obsidian'}`;
-      toast.classList.add('show');
-      setTimeout(() => toast.classList.remove('show'), 2000);
-    }
-  });
-
-  // Watch for system color scheme changes if user hasn't explicitly set a preference
-  if (window.matchMedia) {
-    window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
-      try {
-        if (!localStorage.getItem('tsimon-theme')) {
-          applyTheme(e.matches ? 'light' : 'dark', false);
-        }
-      } catch (err) {}
-    });
-  }
 }
