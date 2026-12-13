@@ -435,8 +435,8 @@ html[lang="es"] .section-subtitle {
 }
 
 .lang-indicator {
-  padding-left: var(--space-sm);
-  border-left: 1px solid var(--border-subtle);
+  padding-left: 0;
+  border-left: none;
   color: var(--text-muted);
   display: inline-flex;
   align-items: center;
@@ -504,27 +504,21 @@ html[lang="es"] .section-subtitle {
 }
 
 /* --------------------------------------------------------------------------
-   6. HERO & OPERATOR SPEC CARD (SECTION 01)
+   6. HERO SECTION (SECTION 01)
    -------------------------------------------------------------------------- */
 .hero-section {
-  padding-top: var(--space-md);
-  padding-bottom: var(--space-xl);
+  padding-top: clamp(18px, 2.6vw, 32px);
+  padding-bottom: clamp(18px, 2.6vw, 32px);
   border-bottom: 1px solid var(--border-subtle);
   background: var(--hero-gradient);
   transition: background 200ms ease;
 }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
-  gap: var(--space-xl);
-  align-items: stretch;
-}
-
 .hero-content {
-  display: flex;
-  flex-direction: column;
+  width: 100%;
   min-width: 0;
+  padding-left: clamp(12px, 1.5vw, 22px);
+  border-left: 2px solid var(--accent-lime);
 }
 
 .hero-eyebrow {
@@ -542,29 +536,13 @@ html[lang="es"] .section-subtitle {
   margin-bottom: var(--space-md);
 }
 
-.hero-title {
-  font-size: clamp(2rem, 1.35rem + 1.85vw, 3.25rem);
-  font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  color: var(--text-primary);
-  margin-bottom: var(--space-md);
-}
-
 .hero-lead {
-  font-size: clamp(1rem, 0.85rem + 0.45vw, 1.3rem);
-  line-height: 1.58;
+  width: 100%;
+  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.32rem);
+  line-height: 1.55;
   color: var(--text-secondary);
   margin-bottom: 0;
-}
-
-.hero-actions {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: auto;
-  padding-top: clamp(1rem, 1.6vw, 1.5rem);
+  text-wrap: balance;
 }
 
 /* Buttons */
@@ -989,14 +967,8 @@ html[lang="es"] .section-subtitle {
 }
 
 @media (min-width: 961px) {
-  .contact-col-header .contact-title {
-    min-height: 2.2rem;
-    display: flex;
-    align-items: center;
-  }
-
   .contact-col-header .contact-subtitle {
-    min-height: 42px;
+    min-height: 1.75rem;
   }
 }
 
@@ -1210,26 +1182,9 @@ html[lang="es"] .section-subtitle {
 /* --------------------------------------------------------------------------
    12. RESPONSIVE MEDIA QUERIES
    -------------------------------------------------------------------------- */
-@media (min-width: 1081px) and (max-width: 1440px) {
-  .hero-actions .btn {
-    padding: 11px 16px;
-    font-size: clamp(0.76rem, 0.92vw, 0.88rem);
-  }
-}
-
 @media (max-width: 1080px) {
-  .hero-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-xl);
-  }
-  .hero-actions {
-    padding-bottom: 0;
-  }
   .matrix-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .projects-grid {
-    grid-template-columns: minmax(0, 1fr);
   }
   .contact-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -1274,7 +1229,7 @@ html[lang="es"] .section-subtitle {
   }
   .hero-section {
     padding-top: var(--space-xl);
-    padding-bottom: var(--space-2xl);
+    padding-bottom: var(--space-xl);
   }
   .matrix-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -1291,19 +1246,7 @@ html[lang="es"] .section-subtitle {
     padding-left: var(--space-md);
     padding-right: var(--space-md);
   }
-  .hero-actions {
-    flex-direction: column;
-    align-items: stretch;
-    width: 100%;
-    gap: var(--space-sm);
-  }
-  .btn {
-    width: 100%;
-    padding: 11px 14px;
-    text-align: center;
-  }
-  .matrix-card,
-  .project-card {
+  .matrix-card {
     padding: 12px;
   }
   .contact-channels-card {

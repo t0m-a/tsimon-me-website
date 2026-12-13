@@ -62,12 +62,6 @@
         </span>
 
         <nav class="top-nav" aria-label="Main Platform Navigation">
-          <ul class="top-nav-list">
-            <li><a href="#matrix" class="top-nav-link">[02 Matrix]</a></li>
-            <li><a href="#projects" class="top-nav-link">[03 Projects]</a></li>
-            <li><a href="#contact" class="top-nav-link">[04 Contact]</a></li>
-          </ul>
-
           <div class="lang-indicator" title="Switch Language">
             <a href="index.html" class="active" aria-label="English">EN</a> /
             <a href="es.html" aria-label="Español">ES</a>
@@ -99,63 +93,14 @@
   <main id="main-content">
 
     <!-- =======================================================================
-         SECTION [01]: HERO & POSITIONING HEADER
+         SECTION [01]: HERO
          ======================================================================= -->
-    <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+    <section id="hero" class="hero-section" aria-label="Introduction">
       <div class="container">
-        <div class="hero-grid">
-          <div class="hero-content">
-            <h1 id="hero-heading" class="hero-title">
-              Resilient Cloud &amp; NOC Infrastructure.<br>
-              Engineered for Full Operational Control.
-            </h1>
-            <p class="hero-lead">
-              13+ years stabilizing multi-tenant cloud, virtualization, and BCDR environments—combining proactive NOC automation with observable, deterministic operations. Trusted across 100+ client environments and 3,500+ endpoints to cut recurring incidents, enforce Zero-Trust baselines, and deliver synchronous UTC-4 coverage across the Americas and Europe.
-            </p>
-            <div class="hero-actions">
-              <a href="#contact" class="btn btn-primary">
-                <span>[ Initiate Technical Inquiry ]</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-              </a>
-              <a href="#projects" class="btn btn-secondary">
-                <span>[ Inspect Architecture &amp; Projects ]</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Operator Specification Telemetry Card -->
-          <aside class="operator-card" aria-label="Operator Specification">
-            <div class="operator-card-header">
-              <div class="terminal-dots" aria-hidden="true">
-                <span class="terminal-dot active"></span>
-                <span class="terminal-dot"></span>
-                <span class="terminal-dot"></span>
-              </div>
-              <span>OPERATOR_SPEC.yaml</span>
-              <span class="status-pill"><span class="status-indicator"></span>ACTIVE</span>
-            </div>
-            <pre class="operator-code-block"><code><span class="key">OPERATOR_SPEC</span>:
-  <span class="key">identity</span>: <span class="string">"Thomas Mathieu Simon"</span>
-  <span class="key">credentials</span>: <span class="string">"AS Telecom &amp; Networks (CNAM France)"</span>
-  <span class="key">current_location</span>: <span class="string">"La Paz, Bolivia [UTC-4]"</span>
-  <span class="key">languages</span>: [<span class="string">"French (Native)"</span>, <span class="string">"English (Fluent)"</span>, <span class="string">"Spanish (Working)"</span>]
-  <span class="key">operational_posture</span>: <span class="string">"Remote Synchronous (US / LATAM / EU Overlap)"</span>
-  <span class="key">machine_layer</span>:
-    - <span class="string">"Cloud &amp; Hybrid Infrastructure (Azure / M365)"</span>
-    - <span class="string">"Enterprise Virtualization (VMware ESXi / Hyper-V)"</span>
-    - <span class="string">"Deterministic IaC (Terraform, Ansible, Linux)"</span>
-    - <span class="string">"High-Signal NOC Observability &amp; SNMP Telemetry"</span>
-  <span class="key">operator_layer</span>:
-    - <span class="string">"AI Context Engineering &amp; Alignment Protocols"</span>
-    - <span class="string">"Local Edge Compute embedded on IoT + Cloudflare"</span>
-    - <span class="string">"Model Context Protocol (MCP) Integration"</span>
-    - <span class="string">"Pedagogical Labs (<a href="https://minkalab.net" target="_blank" rel="noopener noreferrer" class="code-link" title="Visit Minka Lab">Minka Lab</a>)"</span>
-    - <span class="string">"Remote Opportunity Intelligence Evaluator (<a href="https://boliviaremote.work" target="_blank" rel="noopener noreferrer" class="code-link" title="Visit boliviaremote.work">boliviaremote.work</a>)"</span>
-  <span class="key">curriculum_vitae</span>:
-    <span class="key">noc_engineering</span>: <span class="string">"[<a href="assets/Thomas_Simon_Senior_NOC_Engineer.pdf" download class="code-link" title="Download Senior NOC Engineer Resume (PDF)">Senior_NOC_Engineer.pdf</a>]"</span>
-    <span class="key">ai_architecture</span>: <span class="string">"[<a href="assets/Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf" download class="code-link" title="Download AI &amp; Cloud Infrastructure Architect Resume (PDF)">AI_Cloud_Architect.pdf</a>]"</span>
-  <span class="key">status</span>: <span class="highlight">"ONLINE // AVAILABLE_FOR_SELECT_CONTRACTING"</span></code></pre>
-          </aside>
+        <div class="hero-content">
+          <p class="hero-lead">
+            13+ years stabilizing multi-tenant cloud, virtualization, and BCDR environments—combining proactive NOC automation with observable, deterministic operations. Trusted across 100+ client environments and 3,500+ endpoints to cut recurring incidents, enforce Zero-Trust baselines, and deliver synchronous UTC-4 coverage across the Americas and Europe.
+          </p>
         </div>
       </div>
     </section>
@@ -163,11 +108,10 @@
     <!-- =======================================================================
          SECTION [02]: CORE COMPETENCIES MATRIX
          ======================================================================= -->
-    <section id="matrix" class="section-wrapper" aria-labelledby="matrix-heading">
+    <section id="matrix" class="section-wrapper" aria-label="Core Competencies">
       <div class="container">
         <header class="section-header">
           <span class="section-tag">[02 // CORE COMPETENCIES]</span>
-          <h2 id="matrix-heading">Technical Architecture &amp; Operational Matrix</h2>
           <p class="section-subtitle">
             Ground-level engineering competencies built on 13+ years of international production operations, 100+ client tenant environments and 3000+ endpoints.
           </p>
@@ -177,7 +121,6 @@
           <!-- Pillar 1 -->
           <article class="matrix-card">
             <span class="matrix-card-num">01 / INFRASTRUCTURE</span>
-            <h3 class="matrix-card-title">Cloud &amp; Hybrid Infrastructure</h3>
             <p class="matrix-card-desc">
               Design, provisioning, and migration of fault-tolerant environments. Deep expertise across Microsoft Azure, enterprise M365 ecosystems, virtualization clusters, and deterministic automation.
             </p>
@@ -203,8 +146,7 @@
 
           <!-- Pillar 2 -->
           <article class="matrix-card">
-            <span class="matrix-card-num">02 / OBSERVABILITY</span>
-            <h3 class="matrix-card-title">NOC Operations &amp; Incident Triage</h3>
+            <span class="matrix-card-num">02 / NOC OPERATIONS</span>
             <p class="matrix-card-desc">
               Extended off business hours NOC service, Tier-2/3 incident escalation, centralized monitoring pipelines, and rapid root-cause diagnosis. Managing 3,500+ endpoints with high-signal threshold tuning and runbook authoring.
             </p>
@@ -231,50 +173,37 @@
 
           <!-- Pillar 3 -->
           <article class="matrix-card">
-            <span class="matrix-card-num">03 / AI SYSTEMS</span>
-            <h3 class="matrix-card-title">
-              <a href="https://github.com/t0m-a" target="_blank" rel="noopener noreferrer" title="Visit GitHub (External Link)">
-                <span>AI Context &amp; Cognitive Engineering</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            </h3>
+            <span class="matrix-card-num">03 / MSP AT SCALE</span>
             <p class="matrix-card-desc">
-              Transforming unconstrained LLMs into structured cognitive amplifiers, learning and sharing multi-layer curated memory through a Federated Hybrid RAG Memory Server. Model Context Protocol (MCP) integrations, local agent orchestration, designing advanced shared contexts &amp; pipelines, RLHF evaluation, and enforcing epistemic guardrails.
+              Managing 100+ client environments and 3,500+ endpoints through centralized NOC documentation, Tier-2/3 escalations, and BCDR replication pipelines. Achieved a 40% reduction in MTTR and stabilized 99.9%+ availability SLAs.
             </p>
-            <ul class="tech-tags" aria-label="AI Systems Technologies">
-              <li class="tech-tag">MCP Architecture</li>
-              <li class="tech-tag">Local LLMs</li>
-              <li class="tech-tag">Edge AI on IoT</li>
-              <li class="tech-tag">Cognitive Graphs</li>
-              <li class="tech-tag">RLHF Rubrics</li>
-              <li class="tech-tag">Python</li>
-              <li class="tech-tag">LiteRT</li>
-              <li class="tech-tag">AI Workers</li>
-              <li class="tech-tag">Serverless Cloud</li>
-              <li class="tech-tag">Vector Databases</li>
+            <ul class="tech-tags" aria-label="Fleet Observability Stack and Outcomes">
+              <li class="tech-tag">100+ Client Tenants</li>
+              <li class="tech-tag">3,500+ Endpoints</li>
+              <li class="tech-tag">Centralized RMM</li>
+              <li class="tech-tag">PowerShell Diagnostics</li>
+              <li class="tech-tag">BCDR Replication</li>
+              <li class="tech-tag">SNMP Threshold Tuning</li>
+              <li class="tech-tag">40% MTTR Reduction</li>
+              <li class="tech-tag">99.9%+ SLA</li>
             </ul>
           </article>
 
           <!-- Pillar 4 -->
           <article class="matrix-card">
-            <span class="matrix-card-num">04 / SECURITY</span>
-            <h3 class="matrix-card-title">Security &amp; Sovereignty</h3>
+            <span class="matrix-card-num">04 / PEDAGOGY + TRAININGS</span>
             <p class="matrix-card-desc">
-              Pragmatic cybersecurity hardening, Zero-Trust access segmentation, and encryption protocols. Protecting clients and internal IT teams autonomy, critical business applications and data. Eliminating single-point vulnerabilities designing multi-sites resilient architectures and distributed cloud &amp; on-prem BCDR runbooks.
+              Engineered a high-agency technical curriculum via <a href="https://minkalab.net" target="_blank" rel="noopener noreferrer" class="inline-link" title="Visit Minka Lab (External Link)">Minka Lab</a> in La Paz, Bolivia, countering extractive platform models by equipping communities with practical digital hygiene, security, and sovereign infrastructure skills.
             </p>
-            <ul class="tech-tags" aria-label="Security and Sovereignty Technologies">
-              <li class="tech-tag">Zero-Trust Access</li>
-              <li class="tech-tag">GPG / PGP Encryption</li>
-              <li class="tech-tag">Endpoint Hardening</li>
-              <li class="tech-tag">Cloudflare Tunnels</li>
-              <li class="tech-tag">End-to-end 3-2-1-1-0 Backups</li>
-              <li class="tech-tag">Disaster Recovery Architecture</li>
-              <li class="tech-tag">Fault Tolerant Architectures</li>
-              <li class="tech-tag">MFA</li>
-              <li class="tech-tag">EDR</li>
-              <li class="tech-tag">MDR</li>
-              <li class="tech-tag">ITDR</li>
-              <li class="tech-tag">Huntress</li>
+            <ul class="tech-tags" aria-label="Civic Pedagogy Stack and Methods">
+              <li class="tech-tag">Minka Lab</li>
+              <li class="tech-tag">Open-Source Software &amp; Hardware</li>
+              <li class="tech-tag">Offline Documentation Nodes</li>
+              <li class="tech-tag">Encrypted Messaging</li>
+              <li class="tech-tag">AI Literacy Workshops</li>
+              <li class="tech-tag">Digital Hygiene</li>
+              <li class="tech-tag">Sovereign Infrastructure</li>
+              <li class="tech-tag">La Paz, Bolivia</li>
             </ul>
           </article>
         </div>
@@ -282,127 +211,18 @@
     </section>
 
     <!-- =======================================================================
-         SECTION [03]: FEATURED PROJECTS & LAB INITIATIVES
+         SECTION [03]: CONTACT & ENGAGEMENT TERMINAL
          ======================================================================= -->
-    <section id="projects" class="section-wrapper" aria-labelledby="projects-heading">
-      <div class="container">
-        <header class="section-header">
-          <span class="section-tag">[03 // APPLIED ARCHITECTURE &amp; INITIATIVES]</span>
-          <h2 id="projects-heading">Featured Systems &amp; Projects</h2>
-          <p class="section-subtitle">
-            Case studies spanning enterprise MSP infrastructure stabilization, local edge AI compute, and civic digital sovereignty initiatives in Latin America.
-          </p>
-        </header>
-
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="project-card">
-            <span class="project-category">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect></svg>
-              AI Infrastructure &amp; Context Engineering
-            </span>
-            <h3 class="project-title">
-              <a href="https://github.com/t0m-a" target="_blank" rel="noopener noreferrer" title="Visit GitHub (External Link)">
-                <span>AI Federated Memory System</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            </h3>
-            <div class="project-meta-block">
-              <span class="meta-label">Problem Architecture</span>
-              <p class="meta-content">
-                AI coding agents and assistants suffer from session amnesia, stale vector dumps, and vendor lock-in—silently hallucinating and losing context across disconnected IDEs, CLIs, and web surfaces.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Stack &amp; Methods</span>
-              <p class="meta-content">
-                Cloudflare Workers &amp; Durable Objects (SQLite + FTS5), Vectorize (bge-m3 + cross-encoder reranking), temporal Knowledge Graph, Streamable HTTP MCP, CQRS L0/L1/L2 memory hierarchy, and automated R2 backups.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Human &amp; Operational Outcome</span>
-              <p class="meta-content">
-                Engineered a federated edge memory system unifying remote clients, cloud archives, and edge nodes, and open-sourced it as Lemon Ledger, a model-agnostic, auditable MCP context ledger with immutable ADRs, contradiction triage, and LIFO rollback.
-              </p>
-            </div>
-          </article>
-
-          <!-- Project 2 -->
-          <article class="project-card">
-            <span class="project-category">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
-              Enterprise Fleet Operations
-            </span>
-            <h3 class="project-title">Global MSP Multi-Tenant Fleet Observability</h3>
-            <div class="project-meta-block">
-              <span class="meta-label">Problem Architecture</span>
-              <p class="meta-content">
-                Managing 100+ client environments with 3,500+ endpoints, built documentation and NOC processes, performed escalations for Tier-2/3.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Stack &amp; Methods</span>
-              <p class="meta-content">
-                Centralized RMM monitoring, automated PowerShell diagnostic scripts, BCDR replication pipelines, and rigorous SNMP threshold baseline tuning.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Human &amp; Operational Outcome</span>
-              <p class="meta-content">
-                Achieved 40% reduction in MTTR, stabilized 99.9%+ availability SLAs, and codified deterministic runbooks that eliminated operational ambiguity for distributed engineering teams.
-              </p>
-            </div>
-          </article>
-
-          <!-- Project 3 -->
-          <article class="project-card">
-            <span class="project-category">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
-              Civic Pedagogy &amp; Empowerment
-            </span>
-            <h3 class="project-title">
-              <a href="https://minkalab.net" target="_blank" rel="noopener noreferrer" title="Visit Minka Lab (External Link)">
-                <span>Minka Lab</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-            </h3>
-            <div class="project-meta-block">
-              <span class="meta-label">Problem Architecture</span>
-              <p class="meta-content">
-                Learners in developing regions face pervasive platform extractive models and lack structured technical education to protect their data and build sovereign infrastructure.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Stack &amp; Methods</span>
-              <p class="meta-content">
-                Open-source software &amp; hardware, offline documentation nodes, encrypted messaging pipelines, and tailored AI literacy workshops.
-              </p>
-            </div>
-            <div class="project-meta-block">
-              <span class="meta-label">Human &amp; Operational Outcome</span>
-              <p class="meta-content">
-                Engineered high-agency curriculum in La Paz, Bolivia, helping people by equipping them with practical digital hygiene, security, and technical literacy.
-              </p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- =======================================================================
-         SECTION [04]: CONTACT & ENGAGEMENT TERMINAL
-         ======================================================================= -->
-    <section id="contact" class="section-wrapper contact-section" aria-labelledby="contact-heading">
+    <section id="contact" class="section-wrapper contact-section" aria-label="Contacts">
       <div class="container">
         <div class="contact-section-tag">
-          <span class="section-tag">[04 // CONTACTS]</span>
+          <span class="section-tag">[03 // CONTACTS]</span>
         </div>
 
         <div class="contact-grid">
           <!-- Left Column: Technical Engagement -->
           <div class="contact-col contact-left-col">
             <header class="contact-col-header">
-              <h2 id="contact-heading" class="contact-title">Technical Engagement</h2>
               <p class="contact-subtitle">
                 Available for independent or enterprise remote contracting and consulting.
               </p>
@@ -411,37 +231,16 @@
             <!-- Engagement Models -->
             <div class="engagement-models">
               <div class="engagement-model-card">
-                <h3 class="engagement-model-title">// 01. Independent IT &amp; NOC Contracting</h3>
+                <h3 class="engagement-model-title">// Independent IT &amp; NOC Contracting</h3>
                 <p class="engagement-model-desc">
                   Tier-2/3 incident escalation support, virtualization and cloud infrastructure migrations (Azure, VMware, Hyper-V), BCDR audit and deployment, and automated monitoring stack overhaul.
-                </p>
-              </div>
-
-              <div class="engagement-model-card">
-                <h3 class="engagement-model-title">// 02. AI Context Engineering &amp; Alignment</h3>
-                <p class="engagement-model-desc">
-                  Authoring custom Model Context Protocol (MCP) integrations, local private LLM node deployments, RLHF evaluation rubrics, and structured cognitive architectures.
-                </p>
-              </div>
-
-              <div class="engagement-model-card">
-                <h3 class="engagement-model-title">// 03. Civic-Tech &amp; Educational Partnerships</h3>
-                <p class="engagement-model-desc">
-                  Collaborative workshops and infrastructure designs for digital sovereignty, practical encryption, and technology literacy in La Paz, Bolivia and Latin America.
-                </p>
-              </div>
-
-              <div class="engagement-model-card">
-                <h3 class="engagement-model-title">// 04. Collaborative Software Building</h3>
-                <p class="engagement-model-desc">
-                  Building and sharing IT and AI tools on <a href="https://github.com/t0m-a" target="_blank" rel="noopener noreferrer" class="inline-link">github.com/t0m-a</a>.
                 </p>
               </div>
 
               <div class="engagement-model-card" style="border-left: 2px solid var(--accent-cyan);">
                 <h3 class="engagement-model-title" style="color: var(--accent-cyan);">// Operational Telemetry Parameters</h3>
                 <p class="engagement-model-desc">
-                  <strong>Base:</strong> La Paz, Bolivia (UTC-4) · Synchronous with North American business hours (EST/CST/PST) and substantial European overlap. Full bilingual English/French delivery with professional Spanish.
+                  <strong>Base:</strong> La Paz, Bolivia (UTC-4) · Synchronous with North American business hours (EST/CST/PST). Full bilingual English/French delivery with professional Spanish.
                 </p>
               </div>
             </div>
@@ -450,7 +249,6 @@
           <!-- Right Column: Direct Contacts -->
           <div class="contact-col contact-right-col">
             <header class="contact-col-header">
-              <h3 class="contact-title channels-title">Direct Contacts</h3>
               <p class="contact-subtitle channels-subtitle">
                 Reach out directly via verified channels. Inquiries receive prompt replies.
               </p>
@@ -484,31 +282,7 @@
                   </div>
                   <a href="assets/Thomas_Simon_Senior_NOC_Engineer.pdf" download class="copy-btn" title="Download Senior NOC Engineer Resume (PDF)">[Download PDF]</a>
                 </div>
-
-                <!-- Resume: AI & Cloud Infrastructure Architect -->
-                <div class="channel-item">
-                  <div>
-                    <span class="channel-label">RESUME // AI &amp; CLOUD ARCHITECT:</span><br>
-                    <span class="channel-value" style="color: var(--text-primary);">Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf</span>
-                  </div>
-                  <a href="assets/Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf" download class="copy-btn" title="Download AI &amp; Cloud Infrastructure Architect Resume (PDF)">[Download PDF]</a>
-                </div>
-
-                <!-- PGP Encryption & Fingerprint -->
-                <div class="channel-item">
-                  <div style="min-width: 0;">
-                    <span class="channel-label">PGP ENCRYPTION // KEY ID 0xA1048A81B9AEA757:</span><br>
-                    <a href="assets/Thomas M. Simon ts67200@gmail.com-(0xA1048A81B9AEA757)-public.asc" download="Thomas_M_Simon_0xA1048A81B9AEA757_public.asc" class="channel-value pgp-link" title="Download PGP Public Key (.asc)">
-                      BDFC AB33 0606 4875 55F0 C3C6 A104 8A81 B9AE A757
-                    </a>
-                  </div>
-                  <a href="assets/Thomas M. Simon ts67200@gmail.com-(0xA1048A81B9AEA757)-public.asc" download="Thomas_M_Simon_0xA1048A81B9AEA757_public.asc" class="copy-btn" title="Download PGP Public Key (.asc)">[Key.asc]</a>
-                </div>
               </div>
-
-              <a href="mailto:contact@tsimon.me?subject=Technical%20Consulting%20Inquiry%20-%20tsimon.me" class="btn btn-primary" style="width: 100%;">
-                <span>[ Open Direct Mail Client ]</span>
-              </a>
             </div>
           </div>
         </div>
