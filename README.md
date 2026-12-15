@@ -75,7 +75,7 @@ The platform embeds two targeted, production-ready engineering resumes located i
    [`Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf`](assets/Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf)  
    Focused on hybrid cloud topology, automated infrastructure (Terraform/Ansible), private LLM inference, and Model Context Protocol (MCP) integrations.
 2. **Senior NOC Engineer Dossier:**  
-   [`Thomas_Simon_Senior_NOC_Engineer.pdf`](assets/Thomas_Simon_Senior_NOC_Engineer.pdf)  
+   [`Thomas_Simon_Senior_NOC_Engineer_2026-v3.pdf`](assets/Thomas_Simon_Senior_NOC_Engineer_2026-v3.pdf)  
    Focused on 24/7 mission-critical operations, high-availability virtualization (Proxmox/VMware), telemetry (Prometheus/Grafana), and rapid root-cause isolation.
 
 **Access Vectors:**
@@ -113,7 +113,7 @@ Direct security channel verification is integrated into Section `[04]`:
 ├── README.md                      # Platform documentation & operational runbook
 └── assets/                        # Downloadable assets & cryptographic keys
     ├── Thomas_Simon_AI_and_Cloud_Infrastructure_Architect.pdf
-    ├── Thomas_Simon_Senior_NOC_Engineer.pdf
+    ├── Thomas_Simon_Senior_NOC_Engineer_2026-v3.pdf
     └── Thomas M. Simon ts67200@gmail.com-(0xA1048A81B9AEA757)-public.asc
 ```
 
